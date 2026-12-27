@@ -6,7 +6,7 @@ Three small tests about working with AI agents, with the code, the prompts and e
 | --- | --- | --- |
 | How many AI agents is too many? | On sixteen separate tasks, 16 agents took 16 seconds and one took 88. On sixteen changes to the same function, 16 agents took 115 seconds and one took 41. | [Post](https://jdong.dev/blogs/how-many-ai-agents-is-too-many) · [`swarm/`](swarm) |
 | Can one AI teach another a business's rules? | A front-desk AI went from 169 to 328 right out of 360 on messages the teacher never saw. Only its instructions changed. | [Post](https://jdong.dev/blogs/teaching-an-ai-your-house-rules) · [`desk/`](desk) |
-| Can you charge a customer twice? | Four common ways of stopping it broke somewhere in 10,000 random runs. Giving the bank the order number held every time. | [Post](https://jdong.dev/blogs/how-to-stop-charging-customers-twice) · [`twice/`](twice) |
+| Can you charge a customer twice? | Doing nothing broke, and so did three common fixes. Giving the bank the order number held in all 10,000 random runs. | [Post](https://jdong.dev/blogs/how-to-stop-charging-customers-twice) · [`twice/`](twice) |
 
 The times are the middle run of five.
 
