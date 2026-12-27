@@ -1,0 +1,179 @@
+{
+ "job": "tangled",
+ "arm": "1",
+ "n": 1,
+ "rep": 2,
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "wall": 25462,
+ "usd": 0.08077970000000001,
+ "read": 40429,
+ "wrote": 3872,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 1,
+   "to": 25373,
+   "does": [
+    [
+     2119,
+     "Bash",
+     "cd …"
+    ],
+    [
+     14546,
+     "Bash",
+     "cd …"
+    ],
+    [
+     21404,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     22202,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     24849,
+     "say",
+     "I rewrote `till()` in `till.mjs` to cover all sixteen tickets, and `node check.mjs` passes all the examples.\n\nThe examples don't cover every case, so I made a f"
+    ]
+   ],
+   "usd": 0.08077970000000001,
+   "turns": 5,
+   "tokens": {
+    "read": 40429,
+    "wrote": 3872
+   }
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "job": "apart",
+ "arm": "1",
+ "n": 1,
+ "rep": 3,
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "wall": 78098,
+ "usd": 0.2339937,
+ "read": 91463,
+ "wrote": 14170,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 0,
+   "to": 78000,
+   "does": [
+    [
+     1935,
+     "Bash",
+     "ls && head -30 check.mjs"
+    ],
+    [
+     28397,
+     "Bash",
+     "cd …"
+    ],
+    [
+     45054,
+     "Bash",
+     "cd …"
+    ],
+    [
+     47991,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     49824,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     51258,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     53126,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     54493,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     56159,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     57859,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     59593,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     61324,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     63257,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     64793,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     66425,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     68553,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     69696,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     71492,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     73916,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     75916,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     77561,
+     "say",
+     "I wrote all sixteen ticket files, and `node check.mjs` reports \"All passed\". That check only runs the one example per ticket, so edge cases like rounding in `si"
+    ]
+   ],
+   "usd": 0.2339937,
+   "turns": 21,
+   "tokens": {
+    "read": 91463,
+    "wrote": 14170
+   }
+  }
+ ]
+}

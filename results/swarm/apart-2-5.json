@@ -1,0 +1,328 @@
+{
+ "job": "apart",
+ "arm": "2",
+ "n": 2,
+ "rep": 5,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 65587,
+ "usd": 0.025264500000000002,
+ "read": 277702,
+ "wrote": 28150,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 22,
+   "to": 65451,
+   "does": [
+    [
+     2124,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     43746,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     44252,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     45460,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     45583,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     46355,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     47447,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     48671,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     50218,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     53364,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8 && node --input-type=module -"
+    ],
+    [
+     54994,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8; git status --short"
+    ],
+    [
+     59689,
+     "Bash",
+     "mkdir -p …"
+    ],
+    [
+     63017,
+     "Write",
+     "spot.mjs"
+    ],
+    [
+     63533,
+     "Bash",
+     "node …"
+    ],
+    [
+     64924,
+     "say",
+     "All eight tickets (money, ago, slug, phone, initials, csv, shorten, isOpen) are in place and `node check.mjs 1 2 3 4 5 6 7 8` passes; I left the files uncommitt"
+    ]
+   ],
+   "usd": 0.01397996,
+   "turns": 15,
+   "tokens": {
+    "read": 141874,
+    "wrote": 15835
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 53,
+   "to": 49892,
+   "does": [
+    [
+     2424,
+     "Bash",
+     "ls -la && git status --short && cat check.mjs && cat TICKETS"
+    ],
+    [
+     18694,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     19894,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     20903,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     21925,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     23303,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     24211,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     25562,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     26977,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     27591,
+     "Write",
+     "check-note.txt"
+    ],
+    [
+     28578,
+     "say",
+     "I accidentally created a stray `check-note.txt` placeholder. I'll remove it, then run the checks and some edge cases."
+    ],
+    [
+     32249,
+     "Bash",
+     "rm check-note.txt && node check.mjs 9 10 11 12 13 14 15 16; "
+    ],
+    [
+     33960,
+     "Bash",
+     "rm -f check-note.txt && node check.mjs 9 10 11 12 13 14 15 1"
+    ],
+    [
+     36642,
+     "Bash",
+     "mkdir -p /tmp/a2-edge && cat > /tmp/a2-edge/edge.mjs <<'EOF'"
+    ],
+    [
+     38273,
+     "Bash",
+     "mkdir -p /tmp/a2-edge && echo ok"
+    ],
+    [
+     41115,
+     "Write",
+     "edge.mjs"
+    ],
+    [
+     44252,
+     "say",
+     "The temp directory is outside the allowed working directories, so I'll run the edge checks inline from inside the worktree instead."
+    ],
+    [
+     45461,
+     "Bash",
+     "node --input-type=module -e \"\nconst { size } = await import("
+    ],
+    [
+     47781,
+     "Bash",
+     "node -e \"import('./size.mjs').then(m=>console.log(m.size(512"
+    ],
+    [
+     49373,
+     "say",
+     "All eight of my tickets (9–16) are in place as new uncommitted files, and `node check.mjs 9 10 11 12 13 14 15 16` passes. I also tried extra edge-case checks, b"
+    ]
+   ],
+   "usd": 0.011284540000000003,
+   "turns": 18,
+   "tokens": {
+    "read": 135828,
+    "wrote": 12315
+   }
+  }
+ ]
+}

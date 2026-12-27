@@ -1,0 +1,10 @@
+{
+  "name": "ai-agent-tests",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node twice/test.mjs && node sums.mjs"
+  }
+}

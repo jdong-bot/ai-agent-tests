@@ -1,0 +1,288 @@
+{
+ "job": "apart",
+ "arm": "2",
+ "n": 2,
+ "rep": 3,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 45805,
+ "usd": 0.01824239,
+ "read": 164100,
+ "wrote": 19694,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 42,
+   "to": 38778,
+   "does": [
+    [
+     5516,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     25712,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     26755,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     27579,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     28979,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     29553,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     30644,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     31676,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     33287,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     35821,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8 && node --input-type=module -"
+    ],
+    [
+     37315,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8 && git status --short"
+    ],
+    [
+     38294,
+     "say",
+     "Tickets 1–8 are written as the eight files (money, ago, slug, phone, initials, csv, shorten, open), and `node check.mjs 1 2 3 4 5 6 7 8` passes; I left them unc"
+    ]
+   ],
+   "usd": 0.00825355,
+   "turns": 12,
+   "tokens": {
+    "read": 55769,
+    "wrote": 8871
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 92,
+   "to": 45297,
+   "does": [
+    [
+     5516,
+     "Bash",
+     "ls -la && cat check.mjs && cat TICKETS.md | head -c 3000 && "
+    ],
+    [
+     25199,
+     "Bash",
+     "cd …"
+    ],
+    [
+     27394,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     28973,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     29650,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     30642,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     31730,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     32654,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     33850,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     35250,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     37825,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16 && node --input-type=m"
+    ],
+    [
+     39715,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16 && git status --short"
+    ],
+    [
+     42721,
+     "Write",
+     "edge.mjs"
+    ],
+    [
+     43242,
+     "Bash",
+     "cd …"
+    ],
+    [
+     44859,
+     "say",
+     "Tickets 9–16 are written as eight new files in `a2/` (abn, size, and, ranges, share, nth, workdays, changes), and `node check.mjs 9 10 11 12 13 14 15 16` passes"
+    ]
+   ],
+   "usd": 0.00998884,
+   "turns": 15,
+   "tokens": {
+    "read": 108331,
+    "wrote": 10823
+   }
+  }
+ ]
+}

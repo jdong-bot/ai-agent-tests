@@ -1,0 +1,380 @@
+{
+ "job": "apart",
+ "arm": "4",
+ "n": 4,
+ "rep": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 30771,
+ "usd": 0.022134849999999998,
+ "read": 233343,
+ "wrote": 21250,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "from": 20,
+   "to": 25821,
+   "does": [
+    [
+     1824,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status --sh"
+    ],
+    [
+     11146,
+     "Bash",
+     "cd …"
+    ],
+    [
+     13263,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     14250,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     15070,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     16226,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     19128,
+     "Bash",
+     "node check.mjs 1 2 3 4 && cat > /tmp/t14check.mjs <<'EOF'\nim"
+    ],
+    [
+     21352,
+     "Bash",
+     "node check.mjs 1 2 3 4 && node -e \"import('./money.mjs').the"
+    ],
+    [
+     22968,
+     "Bash",
+     "node check.mjs 1 2 3 4"
+    ],
+    [
+     24348,
+     "Bash",
+     "git status --short"
+    ],
+    [
+     25433,
+     "say",
+     "Tickets 1–4 are done in `money.mjs`, `ago.mjs`, `slug.mjs` and `phone.mjs`, and `node check.mjs 1 2 3 4` passes; I haven't committed them."
+    ]
+   ],
+   "usd": 0.0062926300000000004,
+   "turns": 11,
+   "tokens": {
+    "read": 87350,
+    "wrote": 5982
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 43,
+   "to": 30665,
+   "does": [
+    [
+     1837,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     14537,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     15610,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     16577,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     18466,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     20358,
+     "Bash",
+     "node check.mjs 5 6 7 8 && node --input-type=module -e '\nimpo"
+    ],
+    [
+     21738,
+     "Bash",
+     "node check.mjs 5 6 7 8 && git status --short"
+    ],
+    [
+     25408,
+     "Bash",
+     "cat > …"
+    ],
+    [
+     28404,
+     "Write",
+     "edge-check.mjs"
+    ],
+    [
+     28875,
+     "Bash",
+     "node …"
+    ],
+    [
+     30259,
+     "say",
+     "Tickets 5–8 are written as `initials.mjs`, `csv.mjs`, `shorten.mjs` and `open.mjs`, and `node check.mjs 5 6 7 8` passes. I left them uncommitted, and I didn't r"
+    ]
+   ],
+   "usd": 0.00717961,
+   "turns": 11,
+   "tokens": {
+    "read": 63694,
+    "wrote": 7561
+   }
+  },
+  {
+   "role": "worker",
+   "k": 2,
+   "own": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "from": 68,
+   "to": 18093,
+   "does": [
+    [
+     1784,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     8297,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     9716,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     10681,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     11654,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     13042,
+     "Bash",
+     "node check.mjs 9 10 11 12 && node -e \"\nimport('./size.mjs')."
+    ],
+    [
+     15134,
+     "Bash",
+     "node check.mjs 9 10 11 12"
+    ],
+    [
+     16324,
+     "Bash",
+     "node --input-type=module -e \"import {size} from './size.mjs'"
+    ],
+    [
+     17701,
+     "say",
+     "All four tickets (9 to 12) pass `node check.mjs 9 10 11 12`. The files are `abn.mjs`, `size.mjs`, `and.mjs` and `ranges.mjs`, and I haven't committed them. I di"
+    ]
+   ],
+   "usd": 0.004469880000000001,
+   "turns": 9,
+   "tokens": {
+    "read": 41343,
+    "wrote": 4058
+   }
+  },
+  {
+   "role": "worker",
+   "k": 3,
+   "own": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 94,
+   "to": 16711,
+   "does": [
+    [
+     2126,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status --sh"
+    ],
+    [
+     8020,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     8970,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     10342,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     11890,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     13606,
+     "Bash",
+     "node check.mjs 13 14 15 16 && node -e '\nimport(\"./share.mjs\""
+    ],
+    [
+     15242,
+     "Bash",
+     "node check.mjs 13 14 15 16 && git status --short"
+    ],
+    [
+     16248,
+     "say",
+     "Tickets 13–16 are done in `share.mjs`, `nth.mjs`, `workdays.mjs` and `changes.mjs`, and `node check.mjs 13 14 15 16` passes; I left them uncommitted."
+    ]
+   ],
+   "usd": 0.00419273,
+   "turns": 8,
+   "tokens": {
+    "read": 40956,
+    "wrote": 3649
+   }
+  }
+ ]
+}

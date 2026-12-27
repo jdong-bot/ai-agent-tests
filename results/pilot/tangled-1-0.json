@@ -1,0 +1,174 @@
+{
+ "job": "tangled",
+ "arm": "1",
+ "n": 1,
+ "rep": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 43023,
+ "usd": 0.007904060000000001,
+ "read": 35301,
+ "wrote": 9238,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 0,
+   "to": 42053,
+   "does": [
+    [
+     2647,
+     "Bash",
+     "ls -la && cat till.mjs && echo ---- && cat check.mjs && git "
+    ],
+    [
+     38501,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     39057,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     41614,
+     "say",
+     "All sixteen tickets are implemented in `till.mjs` and `node check.mjs` passes, though the money-off coupon is capped at the post-member goods rather than after "
+    ]
+   ],
+   "usd": 0.007904060000000001,
+   "turns": 4,
+   "tokens": {
+    "read": 35301,
+    "wrote": 9238
+   }
+  }
+ ]
+}

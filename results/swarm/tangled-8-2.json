@@ -1,0 +1,666 @@
+{
+ "job": "tangled",
+ "arm": "8",
+ "n": 8,
+ "rep": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 81447,
+ "usd": 0.04357639,
+ "read": 467058,
+ "wrote": 30373,
+ "clashes": 5,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 62,
+ "of": 64,
+ "passedBefore": 62,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1
+   ],
+   "from": 26,
+   "to": 7443,
+   "does": [
+    [
+     1900,
+     "Bash",
+     "cat till.mjs && echo ---- && cat TICKETS.md | head -c 3000 &"
+    ],
+    [
+     5320,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     5873,
+     "Bash",
+     "node check.mjs 1 2"
+    ],
+    [
+     6923,
+     "say",
+     "Tickets 1 and 2 are done in `till.mjs`: each item's line now takes the larger of the 10% bulk discount (qty 10 or more) or the three-for-two free-item discount,"
+    ]
+   ],
+   "usd": 0.0020096500000000004,
+   "turns": 4,
+   "tokens": {
+    "read": 22556,
+    "wrote": 1251
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    2,
+    3
+   ],
+   "from": 52,
+   "to": 11217,
+   "does": [
+    [
+     1614,
+     "Read",
+     "till.mjs"
+    ],
+    [
+     2083,
+     "Read",
+     "TICKETS.md"
+    ],
+    [
+     2685,
+     "Bash",
+     "ls -la && git status --short && git log --oneline -3"
+    ],
+    [
+     7509,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     8476,
+     "Bash",
+     "node check.mjs 3 4; echo \"exit $?\"; node -e 'import(\"./till."
+    ],
+    [
+     9831,
+     "Bash",
+     "node check.mjs 3 4"
+    ],
+    [
+     10708,
+     "say",
+     "Tickets 3 and 4 are done in `till.mjs`: member 5% off now skips clearance items, and `node check.mjs 3 4` passes."
+    ]
+   ],
+   "usd": 0.0030320100000000003,
+   "turns": 7,
+   "tokens": {
+    "read": 36873,
+    "wrote": 2238
+   }
+  },
+  {
+   "role": "worker",
+   "k": 2,
+   "own": [
+    4,
+    5
+   ],
+   "from": 84,
+   "to": 11917,
+   "does": [
+    [
+     1867,
+     "Bash",
+     "cat till.mjs && echo ---TICKETS--- && cat TICKETS.md && echo"
+    ],
+    [
+     6804,
+     "Bash",
+     "ls && cat check.mjs && node check.mjs 5 6"
+    ],
+    [
+     9591,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     10117,
+     "Bash",
+     "node check.mjs 5 6"
+    ],
+    [
+     11399,
+     "say",
+     "Tickets 5 and 6 are in `till.mjs` and `node check.mjs 5 6` passes; the percentage coupon is rounded to the cent, the money-off coupon is capped at the goods, an"
+    ]
+   ],
+   "usd": 0.0033100300000000003,
+   "turns": 5,
+   "tokens": {
+    "read": 38242,
+    "wrote": 2194
+   }
+  },
+  {
+   "role": "worker",
+   "k": 3,
+   "own": [
+    6,
+    7
+   ],
+   "from": 112,
+   "to": 9909,
+   "does": [
+    [
+     1884,
+     "Bash",
+     "cat till.mjs && echo ---TICKETS--- && cat TICKETS.md && echo"
+    ],
+    [
+     6132,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     7294,
+     "Bash",
+     "node check.mjs 7 8; node -e 'import(\"./till.mjs\").then(m=>{c"
+    ],
+    [
+     8386,
+     "Bash",
+     "node check.mjs 7 8"
+    ],
+    [
+     9384,
+     "say",
+     "Tickets 7 (gift wrap) and 8 (delivery) are implemented in `till.mjs`, and `node check.mjs 7 8` passes; I didn't commit."
+    ]
+   ],
+   "usd": 0.0031695399999999998,
+   "turns": 5,
+   "tokens": {
+    "read": 40440,
+    "wrote": 1969
+   }
+  },
+  {
+   "role": "worker",
+   "k": 4,
+   "own": [
+    8,
+    9
+   ],
+   "from": 145,
+   "to": 8636,
+   "does": [
+    [
+     1901,
+     "Bash",
+     "cat till.mjs && echo ---- && cat TICKETS.md && echo ---- && "
+    ],
+    [
+     6733,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     7271,
+     "Bash",
+     "node check.mjs 9 10"
+    ],
+    [
+     8119,
+     "say",
+     "Tickets 9 (remote delivery) and 10 (10% tax, skipped for exempt orders) are added to `till` in `till.mjs`, and `node check.mjs 9 10` passes."
+    ]
+   ],
+   "usd": 0.0026747000000000003,
+   "turns": 4,
+   "tokens": {
+    "read": 27276,
+    "wrote": 1531
+   }
+  },
+  {
+   "role": "worker",
+   "k": 5,
+   "own": [
+    10,
+    11
+   ],
+   "from": 183,
+   "to": 10657,
+   "does": [
+    [
+     1882,
+     "Bash",
+     "cat till.mjs && echo ---- && cat TICKETS.md && echo ---- && "
+    ],
+    [
+     3784,
+     "Bash",
+     "ls && cat check.mjs && node check.mjs 11 12"
+    ],
+    [
+     6348,
+     "say",
+     "Ticket 11 already passes in my copy because there is no tax line yet. Ticket 12 needs the gift card step, so I'll add it after the item loop."
+    ],
+    [
+     7315,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     8114,
+     "Bash",
+     "node check.mjs 11 12; node -e 'import(\"./till.mjs\").then(m=>"
+    ],
+    [
+     9224,
+     "Bash",
+     "node check.mjs 11 12"
+    ],
+    [
+     10131,
+     "say",
+     "Tickets 11 and 12 are done in `till.mjs` and `node check.mjs 11 12` passes; ticket 11 needed no code yet because there is no tax line in this copy, so only the "
+    ]
+   ],
+   "usd": 0.0032413100000000003,
+   "turns": 6,
+   "tokens": {
+    "read": 49152,
+    "wrote": 1952
+   }
+  },
+  {
+   "role": "worker",
+   "k": 6,
+   "own": [
+    12,
+    13
+   ],
+   "from": 237,
+   "to": 9116,
+   "does": [
+    [
+     1891,
+     "Bash",
+     "cat till.mjs && echo ---- && cat TICKETS.md && echo ---- && "
+    ],
+    [
+     5873,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     6425,
+     "Bash",
+     "node check.mjs 13 14; echo \"exit $?\""
+    ],
+    [
+     7709,
+     "Bash",
+     "node check.mjs 13 14"
+    ],
+    [
+     8599,
+     "say",
+     "I added the Card fee (ticket 13) and Paying cash rounding (ticket 14) to `till.mjs`, and `node check.mjs 13 14` passes."
+    ]
+   ],
+   "usd": 0.00246398,
+   "turns": 5,
+   "tokens": {
+    "read": 33765,
+    "wrote": 1603
+   }
+  },
+  {
+   "role": "worker",
+   "k": 7,
+   "own": [
+    14,
+    15
+   ],
+   "from": 279,
+   "to": 10088,
+   "does": [
+    [
+     1951,
+     "Bash",
+     "ls -la && cat till.mjs && cat TICKETS.md && cat check.mjs &&"
+    ],
+    [
+     5227,
+     "say",
+     "Tickets 15 and 16 are the only ones I own. I'll add the validation and the return handling to `till.mjs` without touching the rest of the function."
+    ],
+    [
+     6447,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     7357,
+     "Bash",
+     "node check.mjs 15 16; node -e 'import(\"./till.mjs\").then(m=>"
+    ],
+    [
+     8787,
+     "Bash",
+     "node check.mjs 15 16"
+    ],
+    [
+     9568,
+     "say",
+     "Tickets 15 and 16 are done in `till.mjs` and `node check.mjs 15 16` passes; I left the change uncommitted."
+    ]
+   ],
+   "usd": 0.0031810999999999996,
+   "turns": 5,
+   "tokens": {
+    "read": 40728,
+    "wrote": 1940
+   }
+  },
+  {
+   "role": "merger",
+   "k": 6,
+   "from": 9170,
+   "to": 21674,
+   "does": [
+    [
+     11003,
+     "Bash",
+     "git status && cat TICKETS.md && cat till.mjs && cat check.mj"
+    ],
+    [
+     17313,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     18024,
+     "Bash",
+     "node check.mjs; grep -n '^<<<<<<<\\|^=======\\|^>>>>>>>\\|^||||"
+    ],
+    [
+     19365,
+     "Bash",
+     "node check.mjs; grep -c '^<<<<<<<\\|^=======\\|^>>>>>>>' till."
+    ],
+    [
+     21151,
+     "say",
+     "Resolved the conflict in `till.mjs` with no markers left. Tickets 1, 2, 9, 10, 11, 13 and 14 pass; the 8 remaining failures are tickets nobody has merged yet (3"
+    ]
+   ],
+   "usd": 0.0037006100000000004,
+   "turns": 5,
+   "tokens": {
+    "read": 41823,
+    "wrote": 2492
+   }
+  },
+  {
+   "role": "merger",
+   "k": 7,
+   "from": 21746,
+   "to": 34513,
+   "does": [
+    [
+     23546,
+     "Bash",
+     "git status && cat till.mjs && echo ---TICKETS--- && cat TICK"
+    ],
+    [
+     32083,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     32847,
+     "Bash",
+     "node check.mjs; echo ---; grep -c '^<<<<<<<\\|^=======\\|^>>>>"
+    ],
+    [
+     33994,
+     "say",
+     "The conflict is resolved in `till.mjs` with no markers left, and tickets 1, 2, 15 and 16 pass; the five remaining failures (3, 4, 5, 6, 12) are unmerged tickets"
+    ]
+   ],
+   "usd": 0.00378565,
+   "turns": 4,
+   "tokens": {
+    "read": 29591,
+    "wrote": 2825
+   }
+  },
+  {
+   "role": "merger",
+   "k": 5,
+   "from": 34568,
+   "to": 49497,
+   "does": [
+    [
+     36365,
+     "Bash",
+     "git status && cat TICKETS.md && cat till.mjs && cat check.mj"
+    ],
+    [
+     46455,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     47167,
+     "Bash",
+     "grep -c '^[<=>]\\{7\\}' till.mjs; node check.mjs; node check.m"
+    ],
+    [
+     48977,
+     "say",
+     "Merged `till.mjs` with no conflict markers left, and tickets 11 and 12 pass; `node check.mjs` shows failures only for tickets 3 to 6, which nobody has merged ye"
+    ]
+   ],
+   "usd": 0.00403202,
+   "turns": 4,
+   "tokens": {
+    "read": 30013,
+    "wrote": 3258
+   }
+  },
+  {
+   "role": "merger",
+   "k": 1,
+   "from": 49554,
+   "to": 63908,
+   "does": [
+    [
+     52034,
+     "Bash",
+     "git status && cat TICKETS.md && cat till.mjs && cat check.mj"
+    ],
+    [
+     56101,
+     "Read",
+     "till.mjs"
+    ],
+    [
+     61694,
+     "Edit",
+     "till.mjs"
+    ],
+    [
+     62117,
+     "Bash",
+     "grep -n '^<<<<<<<\\|^=======\\|^>>>>>>>\\|^|||||||' till.mjs; n"
+    ],
+    [
+     63390,
+     "say",
+     "I merged till.mjs with all conflict markers removed and added tickets 3 and 4; `node check.mjs 3 4` passes, and the only failures left in the full run are ticke"
+    ]
+   ],
+   "usd": 0.0042048699999999994,
+   "turns": 5,
+   "tokens": {
+    "read": 44525,
+    "wrote": 2897
+   }
+  },
+  {
+   "role": "merger",
+   "k": 2,
+   "from": 63957,
+   "to": 81362,
+   "does": [
+    [
+     65922,
+     "Bash",
+     "git status && cat till.mjs && echo ---- && cat TICKETS.md &&"
+    ],
+    [
+     74352,
+     "say",
+     "The conflict is between tickets 4 and 7–15 (HEAD) and the coupon tickets 5–6 (a3). The a3 coupon code uses raw price instead of the discounted line amounts and "
+    ],
+    [
+     79114,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     79800,
+     "Bash",
+     "grep -c '^<<<<<<<\\|^=======\\|^>>>>>>>' till.mjs; node check."
+    ],
+    [
+     81007,
+     "say",
+     "Merged `till.mjs` with no conflict markers left, and `node check.mjs` passes all 16 examples; the merge is not committed."
+    ]
+   ],
+   "usd": 0.00477092,
+   "turns": 4,
+   "tokens": {
+    "read": 32074,
+    "wrote": 4223
+   }
+  }
+ ]
+}

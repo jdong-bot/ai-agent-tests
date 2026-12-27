@@ -1,0 +1,252 @@
+{
+ "job": "apart",
+ "arm": "1",
+ "n": 1,
+ "rep": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 92865,
+ "usd": 0.01800324,
+ "read": 153517,
+ "wrote": 19957,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 46,
+ "of": 48,
+ "passedBefore": 46,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    false
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    false,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 1,
+   "to": 91625,
+   "does": [
+    [
+     2624,
+     "Bash",
+     "ls -la && cat check.mjs && git status && git log --oneline |"
+    ],
+    [
+     4257,
+     "Bash",
+     "cat TICKETS.md package.json"
+    ],
+    [
+     49480,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     50914,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     52147,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     53772,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     55180,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     57147,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     58702,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     60767,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     62342,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     64153,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     65803,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     67357,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     69383,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     70898,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     72653,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     74591,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     80518,
+     "Bash",
+     "node check.mjs && node --input-type=module -e \"\nimport {mone"
+    ],
+    [
+     82531,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     88441,
+     "Write",
+     "edge.mjs"
+    ],
+    [
+     89367,
+     "Bash",
+     "node …"
+    ],
+    [
+     91162,
+     "say",
+     "All sixteen tickets are in place as `.mjs` files, and `node check.mjs` reports \"All passed.\" I did not commit anything, and I skipped extra edge-case checks bec"
+    ]
+   ],
+   "usd": 0.01800324,
+   "turns": 23,
+   "tokens": {
+    "read": 153517,
+    "wrote": 19957
+   }
+  }
+ ]
+}

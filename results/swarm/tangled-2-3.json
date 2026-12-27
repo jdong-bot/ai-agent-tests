@@ -1,0 +1,259 @@
+{
+ "job": "tangled",
+ "arm": "2",
+ "n": 2,
+ "rep": 3,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 52265,
+ "usd": 0.018428060000000003,
+ "read": 142728,
+ "wrote": 17346,
+ "clashes": 1,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 19,
+   "to": 23113,
+   "does": [
+    [
+     2076,
+     "Bash",
+     "ls -la && cat till.mjs && cat check.mjs && cat TICKETS.md &&"
+    ],
+    [
+     20177,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     20867,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8; echo \"---\"; node check.mjs"
+    ],
+    [
+     22629,
+     "say",
+     "Tickets 1–8 pass in `till.mjs` (`node check.mjs 1 2 3 4 5 6 7 8`), and the six failures in the full run are tickets 9–16, which are not mine. I did not commit. "
+    ]
+   ],
+   "usd": 0.0055593199999999995,
+   "turns": 4,
+   "tokens": {
+    "read": 34886,
+    "wrote": 5150
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 41,
+   "to": 21836,
+   "does": [
+    [
+     2145,
+     "Bash",
+     "ls -la && cat till.mjs && cat TICKETS.md && cat check.mjs &&"
+    ],
+    [
+     14954,
+     "say",
+     "The base `till.mjs` has none of tickets 1–8, so I'll add only the 9–16 logic on top of it. Writing the change now."
+    ],
+    [
+     17942,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     19277,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16; node -e 'import(\"./ti"
+    ],
+    [
+     20586,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16; git diff --stat"
+    ],
+    [
+     21396,
+     "say",
+     "Tickets 9–16 are implemented in `till.mjs` in my copy, and `node check.mjs 9 10 11 12 13 14 15 16` passes; I did not commit."
+    ]
+   ],
+   "usd": 0.0054599900000000005,
+   "turns": 5,
+   "tokens": {
+    "read": 50180,
+    "wrote": 4856
+   }
+  },
+  {
+   "role": "merger",
+   "k": 0,
+   "from": 23165,
+   "to": 52183,
+   "does": [
+    [
+     24766,
+     "Bash",
+     "git status && cat till.mjs && echo ---- && cat TICKETS.md &&"
+    ],
+    [
+     49047,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     49843,
+     "Bash",
+     "node check.mjs; echo \"exit $?\"; grep -nE '^(<<<<<<<|=======|"
+    ],
+    [
+     51011,
+     "Bash",
+     "node check.mjs; grep -cE '^(<<<<<<<|=======|>>>>>>>|\\|\\|\\|\\|"
+    ],
+    [
+     51825,
+     "say",
+     "I merged `till.mjs` so tickets 1–16 all pass `node check.mjs`, with no conflict markers left; the merge is not committed."
+    ]
+   ],
+   "usd": 0.00740875,
+   "turns": 5,
+   "tokens": {
+    "read": 57662,
+    "wrote": 7340
+   }
+  }
+ ]
+}

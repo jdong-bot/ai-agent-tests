@@ -1,0 +1,298 @@
+{
+ "job": "apart",
+ "arm": "2",
+ "n": 2,
+ "rep": 2,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 55770,
+ "usd": 0.020687960000000002,
+ "read": 171402,
+ "wrote": 23396,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 30,
+   "to": 55648,
+   "does": [
+    [
+     1650,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     31722,
+     "Bash",
+     "cat > money.mjs <<'EOF'\nexport function money(cents) {\n  con"
+    ],
+    [
+     39959,
+     "Bash",
+     "cat > money.mjs <<'EOF'\nexport function money(cents) {\n  con"
+    ],
+    [
+     42078,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     43170,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     44013,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     45108,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     45918,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     47017,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     47920,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     49252,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     49998,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8"
+    ],
+    [
+     52654,
+     "Write",
+     "edge.mjs"
+    ],
+    [
+     53192,
+     "Bash",
+     "node /tmp/a1_edge/edge.mjs …"
+    ],
+    [
+     55221,
+     "say",
+     "All eight tickets pass `node check.mjs 1 2 3 4 5 6 7 8`. The files (`money.mjs`, `ago.mjs`, `slug.mjs`, `phone.mjs`, `initials.mjs`, `csv.mjs`, `shorten.mjs`, `"
+    ]
+   ],
+   "usd": 0.0126613,
+   "turns": 15,
+   "tokens": {
+    "read": 102741,
+    "wrote": 14754
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 74,
+   "to": 33635,
+   "does": [
+    [
+     1633,
+     "Bash",
+     "ls -la && git status --short && cat check.mjs && cat TICKETS"
+    ],
+    [
+     15638,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     16933,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     17942,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     18951,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     20113,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     21120,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     22450,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     23889,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     26186,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16 && node -e '\nimport(\"."
+    ],
+    [
+     27525,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16"
+    ],
+    [
+     31718,
+     "Write",
+     "edge9to16.mjs"
+    ],
+    [
+     31914,
+     "Bash",
+     "node …"
+    ],
+    [
+     33110,
+     "say",
+     "All eight of my tickets (9–16) are written as separate files, and `node check.mjs 9 10 11 12 13 14 15 16` passes. I could not run extra edge-case checks because"
+    ]
+   ],
+   "usd": 0.008026660000000001,
+   "turns": 14,
+   "tokens": {
+    "read": 68661,
+    "wrote": 8642
+   }
+  }
+ ]
+}

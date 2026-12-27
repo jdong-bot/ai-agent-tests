@@ -1,0 +1,288 @@
+{
+ "job": "apart",
+ "arm": "2",
+ "n": 2,
+ "rep": 4,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 46352,
+ "usd": 0.017042560000000002,
+ "read": 129172,
+ "wrote": 18583,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 47,
+ "of": 48,
+ "passedBefore": 47,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    false,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 46,
+   "to": 46207,
+   "does": [
+    [
+     1617,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     27868,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     29307,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     30662,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     31283,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     32114,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     33257,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     34813,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     36154,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     36944,
+     "Write",
+     "ago.mjs.tmp-unused"
+    ],
+    [
+     38548,
+     "say",
+     "I made two mistakes in that batch: the `ago.mjs` logic is convoluted, and I accidentally created a stray `ago.mjs.tmp-unused` file. I'll rewrite `ago.mjs` clean"
+    ],
+    [
+     39560,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     40207,
+     "Bash",
+     "rm -f ago.mjs.tmp-unused && node check.mjs 1 2 3 4 5 6 7 8; "
+    ],
+    [
+     43390,
+     "Bash",
+     "node -e '\nconst m=(await import(\"./money.mjs\")).money;\n' 2>/"
+    ],
+    [
+     45872,
+     "say",
+     "All eight tickets are written (`money`, `ago`, `slug`, `phone`, `initials`, `csv`, `shorten`, `open`) and `node check.mjs 1 2 3 4 5 6 7 8` passes; the files are"
+    ]
+   ],
+   "usd": 0.00983149,
+   "turns": 14,
+   "tokens": {
+    "read": 79020,
+    "wrote": 10792
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 79,
+   "to": 31381,
+   "does": [
+    [
+     1760,
+     "Bash",
+     "ls -la && cat check.mjs && cat TICKETS.md | head -c 3000 && "
+    ],
+    [
+     17116,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     18532,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     19563,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     20584,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     21915,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     22880,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     24071,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     25530,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     27999,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16 && node -e '\nimport(\"."
+    ],
+    [
+     29502,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16; git status --short"
+    ],
+    [
+     30973,
+     "say",
+     "All eight of my tickets (9–16) are written as separate files, and `node check.mjs 9 10 11 12 13 14 15 16` passes. The changes are uncommitted in the `a2` worktr"
+    ]
+   ],
+   "usd": 0.007211070000000001,
+   "turns": 12,
+   "tokens": {
+    "read": 50152,
+    "wrote": 7791
+   }
+  }
+ ]
+}

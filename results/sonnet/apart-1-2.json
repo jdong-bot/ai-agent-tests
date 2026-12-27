@@ -1,0 +1,247 @@
+{
+ "job": "apart",
+ "arm": "1",
+ "n": 1,
+ "rep": 2,
+ "model": "claude-sonnet-5-5",
+ "effort": "medium",
+ "wall": 62546,
+ "usd": 0.18578459999999997,
+ "read": 81352,
+ "wrote": 10784,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 0,
+   "to": 62447,
+   "does": [
+    [
+     1980,
+     "Bash",
+     "cd …"
+    ],
+    [
+     28605,
+     "Bash",
+     "cd …"
+    ],
+    [
+     30857,
+     "Bash",
+     "cd …"
+    ],
+    [
+     31688,
+     "say",
+     "I'll write the files with the Write tool instead."
+    ],
+    [
+     33083,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     34880,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     36315,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     38146,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     39546,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     41281,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     42814,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     44813,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     46547,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     48314,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     49915,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     51580,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     53312,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     54751,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     56547,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     58771,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     60519,
+     "Bash",
+     "cd …"
+    ],
+    [
+     62044,
+     "say",
+     "I wrote all sixteen files, and `node check.mjs` passes every example. The examples only cover one case per ticket. I didn't test edge cases such as negative mon"
+    ]
+   ],
+   "usd": 0.18578459999999997,
+   "turns": 21,
+   "tokens": {
+    "read": 81352,
+    "wrote": 10784
+   }
+  }
+ ]
+}

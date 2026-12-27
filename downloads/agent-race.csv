@@ -1,0 +1,68 @@
+model,work,team,run,seconds,seconds_when_planner_finished,seconds_when_last_worker_finished,cost_usd_at_list_price,tokens_read,tokens_written,merge_conflicts,hidden_tests_passed,hidden_tests,tests_left_out_because_an_example_showed_them
+claude-haiku-5-5,separate tasks,1,1,95.6,0.0,95.5,0.0186,143265,22532,0,48,48,0
+claude-haiku-5-5,separate tasks,1,2,79.6,0.0,79.5,0.0170,134771,20226,0,48,48,0
+claude-haiku-5-5,separate tasks,1,3,95.3,0.0,95.2,0.0208,200529,24373,0,47,48,0
+claude-haiku-5-5,separate tasks,1,4,87.6,0.0,87.5,0.0191,161923,22525,0,47,48,0
+claude-haiku-5-5,separate tasks,1,5,82.1,0.0,82.0,0.0181,155406,21236,0,48,48,0
+claude-haiku-5-5,separate tasks,2,1,46.3,0.0,46.2,0.0175,146168,19162,0,48,48,0
+claude-haiku-5-5,separate tasks,2,2,55.8,0.0,55.6,0.0207,171402,23396,0,48,48,0
+claude-haiku-5-5,separate tasks,2,3,45.8,0.0,45.3,0.0182,164100,19694,0,48,48,0
+claude-haiku-5-5,separate tasks,2,4,46.4,0.0,46.2,0.0170,129172,18583,0,47,48,0
+claude-haiku-5-5,separate tasks,2,5,65.6,0.0,65.5,0.0253,277702,28150,0,48,48,0
+claude-haiku-5-5,separate tasks,4,1,30.8,0.0,30.7,0.0221,233343,21250,0,48,48,0
+claude-haiku-5-5,separate tasks,4,2,21.0,0.0,20.9,0.0178,179492,15872,0,48,48,0
+claude-haiku-5-5,separate tasks,4,3,25.5,0.0,25.4,0.0192,209182,17433,0,47,48,0
+claude-haiku-5-5,separate tasks,4,4,24.1,0.0,24.0,0.0211,220912,20119,0,48,48,0
+claude-haiku-5-5,separate tasks,4,5,21.7,0.0,21.6,0.0192,209635,17436,0,47,48,0
+claude-haiku-5-5,separate tasks,8,1,21.0,0.0,20.9,0.0286,353267,23303,0,47,48,0
+claude-haiku-5-5,separate tasks,8,2,18.2,0.0,18.0,0.0265,335085,20881,0,48,48,0
+claude-haiku-5-5,separate tasks,8,3,22.2,0.0,22.1,0.0278,348904,22371,0,48,48,0
+claude-haiku-5-5,separate tasks,8,4,19.5,0.0,19.4,0.0288,375337,23228,0,47,48,0
+claude-haiku-5-5,separate tasks,8,5,20.5,0.0,20.4,0.0300,393506,24555,0,48,48,0
+claude-haiku-5-5,separate tasks,16,1,18.7,0.0,18.6,0.0410,551694,28814,0,48,48,0
+claude-haiku-5-5,separate tasks,16,2,15.6,0.0,15.5,0.0407,532860,28957,0,48,48,0
+claude-haiku-5-5,separate tasks,16,3,13.3,0.0,13.2,0.0397,547443,26708,0,48,48,0
+claude-haiku-5-5,separate tasks,16,4,15.7,0.0,15.6,0.0398,533869,27624,0,47,48,0
+claude-haiku-5-5,separate tasks,16,5,17.4,0.0,17.3,0.0394,521856,28345,0,48,48,0
+claude-haiku-5-5,one shared function,1,1,38.8,0.0,38.7,0.0082,54343,9231,0,61,61,3
+claude-haiku-5-5,one shared function,1,2,42.6,0.0,42.6,0.0089,73279,9914,0,61,61,3
+claude-haiku-5-5,one shared function,1,3,41.3,0.0,41.2,0.0083,35899,9812,0,58,61,3
+claude-haiku-5-5,one shared function,1,4,42.1,0.0,42.0,0.0088,73225,9871,0,61,61,3
+claude-haiku-5-5,one shared function,1,5,39.8,0.0,39.7,0.0084,55293,9562,0,61,61,3
+claude-haiku-5-5,one shared function,2,1,46.4,0.0,28.7,0.0160,132613,14581,1,59,61,3
+claude-haiku-5-5,one shared function,2,2,48.6,0.0,21.5,0.0177,158609,15867,1,61,61,3
+claude-haiku-5-5,one shared function,2,3,52.3,0.0,23.1,0.0184,142728,17346,1,61,61,3
+claude-haiku-5-5,one shared function,2,4,47.9,0.0,22.4,0.0170,158161,14724,1,61,61,3
+claude-haiku-5-5,one shared function,2,5,48.4,0.0,22.4,0.0174,142828,15625,1,61,61,3
+claude-haiku-5-5,one shared function,4,1,53.6,0.0,19.5,0.0238,241052,19691,1,61,61,3
+claude-haiku-5-5,one shared function,4,2,62.3,0.0,16.6,0.0282,282861,23047,2,61,61,3
+claude-haiku-5-5,one shared function,4,3,54.5,0.0,20.7,0.0288,289393,23743,2,61,61,3
+claude-haiku-5-5,one shared function,4,4,72.7,0.0,23.5,0.0328,333683,27096,3,61,61,3
+claude-haiku-5-5,one shared function,4,5,62.6,0.0,16.0,0.0280,269790,22449,2,61,61,3
+claude-haiku-5-5,one shared function,8,1,84.1,0.0,16.3,0.0428,440018,32607,3,61,61,3
+claude-haiku-5-5,one shared function,8,2,81.4,0.0,11.9,0.0436,467058,30373,5,59,61,3
+claude-haiku-5-5,one shared function,8,3,81.7,0.0,12.0,0.0443,489847,29260,4,58,61,3
+claude-haiku-5-5,one shared function,8,4,76.1,0.0,12.1,0.0414,539337,30220,3,59,61,3
+claude-haiku-5-5,one shared function,8,5,56.3,0.0,12.2,0.0358,409629,24819,3,58,61,3
+claude-haiku-5-5,one shared function,8 and a planner,1,164.3,129.2,152.4,0.0723,1038325,56517,0,61,61,3
+claude-haiku-5-5,one shared function,8 and a planner,2,117.7,103.5,117.6,0.0594,765959,46072,0,61,61,3
+claude-haiku-5-5,one shared function,8 and a planner,3,138.6,120.1,138.5,0.0685,967331,55426,0,61,61,3
+claude-haiku-5-5,one shared function,8 and a planner,4,126.1,102.8,126.0,0.0634,844115,52828,0,61,61,3
+claude-haiku-5-5,one shared function,8 and a planner,5,131.9,112.6,131.8,0.0668,879245,54480,0,61,61,3
+claude-haiku-5-5,one shared function,16,1,114.0,0.0,11.0,0.0654,761682,43650,7,58,61,3
+claude-haiku-5-5,one shared function,16,2,131.7,0.0,12.8,0.0701,833582,47508,8,61,61,3
+claude-haiku-5-5,one shared function,16,3,114.7,0.0,12.8,0.0651,802848,44861,7,47,61,3
+claude-haiku-5-5,one shared function,16,4,48.0,0.0,13.2,0.0464,570322,29239,2,43,61,3
+claude-haiku-5-5,one shared function,16,5,172.2,0.0,13.9,0.0819,971013,56895,10,58,61,3
+claude-sonnet-5-5,separate tasks,1,1,77.2,0.0,77.1,0.2312,66918,14162,0,48,48,0
+claude-sonnet-5-5,separate tasks,1,2,62.5,0.0,62.4,0.1858,81352,10784,0,48,48,0
+claude-sonnet-5-5,separate tasks,1,3,78.1,0.0,78.0,0.2340,91463,14170,0,48,48,0
+claude-sonnet-5-5,separate tasks,8,1,16.8,0.0,16.7,0.3071,242424,13454,0,48,48,0
+claude-sonnet-5-5,separate tasks,8,2,16.4,0.0,16.3,0.3276,266065,14381,0,48,48,0
+claude-sonnet-5-5,separate tasks,8,3,18.3,0.0,18.2,0.3073,255753,13377,0,48,48,0
+claude-sonnet-5-5,one shared function,1,1,24.0,0.0,24.0,0.0795,40198,3791,0,61,61,3
+claude-sonnet-5-5,one shared function,1,2,25.5,0.0,25.4,0.0808,40429,3872,0,61,61,3
+claude-sonnet-5-5,one shared function,1,3,23.9,0.0,23.8,0.0785,40100,3729,0,61,61,3
+claude-sonnet-5-5,one shared function,8,1,74.5,0.0,13.2,0.5311,307269,15885,3,61,61,3
+claude-sonnet-5-5,one shared function,8,2,80.6,0.0,15.6,0.4776,359155,18337,3,61,61,3
+claude-sonnet-5-5,one shared function,8,3,77.2,0.0,11.2,0.4329,325010,15591,4,51,61,3

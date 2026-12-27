@@ -1,0 +1,264 @@
+{
+ "job": "tangled",
+ "arm": "2",
+ "n": 2,
+ "rep": 4,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 47860,
+ "usd": 0.017032549999999997,
+ "read": 158161,
+ "wrote": 14724,
+ "clashes": 1,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 19,
+   "to": 22357,
+   "does": [
+    [
+     1630,
+     "Bash",
+     "ls -la && cat till.mjs && cat check.mjs && cat TICKETS.md &&"
+    ],
+    [
+     20623,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     21233,
+     "Bash",
+     "node check.mjs 1 2 3 4 5 6 7 8; git status --short"
+    ],
+    [
+     22002,
+     "say",
+     "Tickets 1–8 are implemented in `till.mjs` and `node check.mjs 1 2 3 4 5 6 7 8` passes; the changes are uncommitted in the working tree."
+    ]
+   ],
+   "usd": 0.00549821,
+   "turns": 4,
+   "tokens": {
+    "read": 34496,
+    "wrote": 5191
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 40,
+   "to": 15572,
+   "does": [
+    [
+     1610,
+     "Bash",
+     "ls -la && cat till.mjs && cat check.mjs && cat TICKETS.md &&"
+    ],
+    [
+     8327,
+     "say",
+     "Tickets 1–8 aren't in this copy yet, so I'll implement only 9–16 in the tail of `till` and leave the item loop alone for easier merging."
+    ],
+    [
+     11446,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     12650,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16; node -e 'import(\"./ti"
+    ],
+    [
+     13783,
+     "Bash",
+     "node check.mjs 9 10 11 12 13 14 15 16"
+    ],
+    [
+     15045,
+     "say",
+     "Tickets 9–16 are implemented in `till.mjs` and all their examples pass (`node check.mjs 9 10 11 12 13 14 15 16`); I haven't committed."
+    ]
+   ],
+   "usd": 0.00441026,
+   "turns": 5,
+   "tokens": {
+    "read": 47127,
+    "wrote": 3418
+   }
+  },
+  {
+   "role": "merger",
+   "k": 0,
+   "from": 22411,
+   "to": 47773,
+   "does": [
+    [
+     23945,
+     "Bash",
+     "git status && cat till.mjs && cat TICKETS.md && cat check.mj"
+    ],
+    [
+     37976,
+     "Read",
+     "till.mjs"
+    ],
+    [
+     43960,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     45290,
+     "Bash",
+     "node check.mjs; grep -c '^\\(<<<<<<<\\|=======\\|>>>>>>>\\||||||"
+    ],
+    [
+     46482,
+     "Bash",
+     "node check.mjs; grep -c '^\\(<<<<<<<\\|=======\\|>>>>>>>\\||||||"
+    ],
+    [
+     47337,
+     "say",
+     "I merged `till.mjs` so tickets 1–16 all work together, removed every conflict marker, and `node check.mjs` reports all passed."
+    ]
+   ],
+   "usd": 0.007124079999999999,
+   "turns": 6,
+   "tokens": {
+    "read": 76538,
+    "wrote": 6115
+   }
+  }
+ ]
+}

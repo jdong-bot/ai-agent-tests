@@ -1,0 +1,262 @@
+{
+ "job": "apart",
+ "arm": "1",
+ "n": 1,
+ "rep": 5,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 82095,
+ "usd": 0.01808232,
+ "read": 155406,
+ "wrote": 21236,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 0,
+   "to": 82014,
+   "does": [
+    [
+     2082,
+     "Bash",
+     "ls -la && git status --short && cat check.mjs && cat package"
+    ],
+    [
+     3115,
+     "Read",
+     "TICKETS.md"
+    ],
+    [
+     49321,
+     "say",
+     "I have all sixteen tickets. Writing the sixteen files now, then running the examples."
+    ],
+    [
+     50180,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     51210,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     52086,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     53163,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     53978,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     55121,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     56479,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     57777,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     58785,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     60459,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     61468,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     62479,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     63994,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     64899,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     66125,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     67543,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     73468,
+     "Bash",
+     "node check.mjs && cat > …"
+    ],
+    [
+     74649,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     75354,
+     "say",
+     "All 16 examples pass. Next I'll run a few edge cases outside the repo."
+    ],
+    [
+     78941,
+     "Write",
+     "extra.mjs"
+    ],
+    [
+     79456,
+     "Bash",
+     "node …"
+    ],
+    [
+     81493,
+     "say",
+     "All 16 tickets are written and `node check.mjs` passes every example. I did not run extra edge-case checks because writing a scratch file outside the repo was n"
+    ]
+   ],
+   "usd": 0.01808232,
+   "turns": 23,
+   "tokens": {
+    "read": 155406,
+    "wrote": 21236
+   }
+  }
+ ]
+}

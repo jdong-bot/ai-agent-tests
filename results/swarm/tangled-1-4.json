@@ -1,0 +1,184 @@
+{
+ "job": "tangled",
+ "arm": "1",
+ "n": 1,
+ "rep": 4,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 42087,
+ "usd": 0.008838990000000001,
+ "read": 73225,
+ "wrote": 9871,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 0,
+   "to": 41999,
+   "does": [
+    [
+     1628,
+     "Bash",
+     "ls -la && cat till.mjs && echo ---- && cat check.mjs && git "
+    ],
+    [
+     32344,
+     "Read",
+     "till.mjs"
+    ],
+    [
+     37907,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     39263,
+     "Bash",
+     "node check.mjs; node -e 'import(\"./till.mjs\").then(({till})="
+    ],
+    [
+     40424,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     41598,
+     "say",
+     "All 16 tickets are implemented in `till.mjs`, and `node check.mjs` passes all examples. I did not commit.\n\nTwo rules in the spec were ambiguous, so I chose the "
+    ]
+   ],
+   "usd": 0.008838990000000001,
+   "turns": 6,
+   "tokens": {
+    "read": 73225,
+    "wrote": 9871
+   }
+  }
+ ]
+}

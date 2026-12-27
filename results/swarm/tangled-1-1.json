@@ -1,0 +1,179 @@
+{
+ "job": "tangled",
+ "arm": "1",
+ "n": 1,
+ "rep": 1,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 38799,
+ "usd": 0.00815234,
+ "read": 54343,
+ "wrote": 9231,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 64,
+ "of": 64,
+ "passedBefore": 64,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 1,
+   "to": 38730,
+   "does": [
+    [
+     1705,
+     "Bash",
+     "ls -la && cat till.mjs && cat check.mjs && git status && git"
+    ],
+    [
+     34980,
+     "Write",
+     "till.mjs"
+    ],
+    [
+     36082,
+     "Bash",
+     "node check.mjs && node -e \"import('./till.mjs').then(m=>{con"
+    ],
+    [
+     37185,
+     "Bash",
+     "node check.mjs"
+    ],
+    [
+     38348,
+     "say",
+     "All sixteen tickets are implemented in `till.mjs`, and `node check.mjs` passes all examples. I did not commit."
+    ]
+   ],
+   "usd": 0.00815234,
+   "turns": 5,
+   "tokens": {
+    "read": 54343,
+    "wrote": 9231
+   }
+  }
+ ]
+}

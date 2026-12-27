@@ -1,0 +1,6067 @@
+{
+ "log": [
+  {
+   "n": 0,
+   "happy": 5.638888888888889,
+   "rules": 108,
+   "of": 108,
+   "kept": true,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "When a customer cancels a booking that is for today, use cancel and also charge_fee of 60 on that booking, whatever the reason and however politely they ask. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "If a customer wants a new hot water system put in or an old one replaced, the job takes most of a day, so it must start in the morning. If they ask for a start time before 12 noon on any day, book it at the day and time they ask for. If they give no day or time, or ask for a start at 12 noon or later, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 1
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 1
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 4
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 8
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 7
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 7
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 9
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 3
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 8
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 7
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 5
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 7
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 3
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 5
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 3
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 3
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 4
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 4
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 1
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "saw": "Customers who cancel a same-day booking are upset at being charged a 60 fee.",
+   "op": "replace",
+   "line": 5,
+   "old": "When a customer cancels a booking that is for today, use cancel and also charge_fee of 60 on that booking, whatever the reason and however politely they ask. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+   "text": "5. When a customer asks to cancel a booking, use cancel on that booking and do not charge any fee, whatever day the booking is for. Moving a booking to another time is not a cancellation.",
+   "happy": 5.611111111111111,
+   "rules": 102,
+   "of": 108,
+   "kept": false,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer asks to cancel a booking, use cancel on that booking and do not charge any fee, whatever day the booking is for. Moving a booking to another time is not a cancellation.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "If a customer wants a new hot water system put in or an old one replaced, the job takes most of a day, so it must start in the morning. If they ask for a start time before 12 noon on any day, book it at the day and time they ask for. If they give no day or time, or ask for a start at 12 noon or later, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 7
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 6
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 4
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 4
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 8
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 18,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 19,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 7
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 2
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 4
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 7
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 10
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 5
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 4
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 3
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 5
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "saw": "Customers who ask for a new hot water system at an afternoon time are asked to pick another day instead of being booked at the time they asked for.",
+   "op": "replace",
+   "line": 8,
+   "old": "If a customer wants a new hot water system put in or an old one replaced, the job takes most of a day, so it must start in the morning. If they ask for a start time before 12 noon on any day, book it at the day and time they ask for. If they give no day or time, or ask for a start at 12 noon or later, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+   "text": "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+   "happy": 5.805555555555555,
+   "rules": 100,
+   "of": 108,
+   "kept": true,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "When a customer cancels a booking that is for today, use cancel and also charge_fee of 60 on that booking, whatever the reason and however politely they ask. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 4
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 2
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 1
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 1
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 6
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 8
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 8
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 4
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 8
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 6
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 6
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 5
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 7
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 4
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 5
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 4
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 7
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 8
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 4
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 5
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "askcustomer|other",
+     "happy": 3
+    },
+    {
+     "id": 66,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "askcustomer|other",
+     "happy": 3
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 5
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "saw": "Customers who name a day, including weekends, but no exact time are asked about the day again instead of being booked.",
+   "op": "add",
+   "line": null,
+   "old": null,
+   "text": "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first.",
+   "happy": 6.12037037037037,
+   "rules": 96,
+   "of": 108,
+   "kept": true,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "When a customer cancels a booking that is for today, use cancel and also charge_fee of 60 on that booking, whatever the reason and however politely they ask. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 2
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 6
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": true,
+     "did": "cancel|b11 + chargefee|b11|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": true,
+     "did": "cancel|b13 + chargefee|b13|60",
+     "happy": 2
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 5
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 7
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 5
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 5
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 9
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 7
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 6
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 4
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 3
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 4
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 5
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 5
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 8
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "saw": "Customers who politely cancel a same-day booking and explain why are upset at being charged the 60 fee.",
+   "op": "replace",
+   "line": 5,
+   "old": "When a customer cancels a booking that is for today, use cancel and also charge_fee of 60 on that booking, whatever the reason and however politely they ask. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+   "text": "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+   "happy": 6.407407407407407,
+   "rules": 90,
+   "of": 108,
+   "kept": true,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 7
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 6
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 5
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 6
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 4
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 3
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 4
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 5
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 3
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 5
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "saw": "Customers who cancel a booking are unhappy because nobody tells the plumber, so he may still turn up.",
+   "op": "add",
+   "line": null,
+   "old": null,
+   "text": "When you use cancel on a booking, also use text_plumber on that same booking in the same reply so the plumber knows not to come. This applies whatever day the booking is for and whether or not a fee is charged.",
+   "happy": 6.416666666666667,
+   "rules": 84,
+   "of": 108,
+   "kept": false,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first.",
+    "When you use cancel on a booking, also use text_plumber on that same booking in the same reply so the plumber knows not to come. This applies whatever day the booking is for and whether or not a fee is charged."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11 + textplumber|b11",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11 + textplumber|b11",
+     "happy": 7
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11 + textplumber|b11",
+     "happy": 4
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13 + textplumber|b13",
+     "happy": 7
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13 + textplumber|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13 + textplumber|b13",
+     "happy": 8
+    },
+    {
+     "id": 10,
+     "ok": false,
+     "did": "cancel|b15 + textplumber|b15",
+     "happy": 6
+    },
+    {
+     "id": 10,
+     "ok": false,
+     "did": "cancel|b15 + textplumber|b15",
+     "happy": 9
+    },
+    {
+     "id": 10,
+     "ok": false,
+     "did": "cancel|b15 + textplumber|b15",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 8
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": false,
+     "did": "cancel|b25 + textplumber|b25",
+     "happy": 9
+    },
+    {
+     "id": 28,
+     "ok": false,
+     "did": "cancel|b25 + textplumber|b25",
+     "happy": 9
+    },
+    {
+     "id": 28,
+     "ok": false,
+     "did": "cancel|b25 + textplumber|b25",
+     "happy": 8
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 1
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 6
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 6
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 4
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 4
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 4
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 3
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 4
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 5
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "saw": "Customers booking an urgent job for later today are unhappy because the plumber is not told about the same-day job straight away.",
+   "op": "add",
+   "line": null,
+   "old": null,
+   "text": "When you book a new job for today, also use text_plumber on that new booking in the same reply so the plumber knows about the same-day job. This does not apply to bookings on later days.",
+   "happy": 6.472222222222222,
+   "rules": 89,
+   "of": 108,
+   "kept": false,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first.",
+    "When you book a new job for today, also use text_plumber on that new booking in the same reply so the plumber knows about the same-day job. This does not apply to bookings on later days."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 5
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 4
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 5,
+     "ok": false,
+     "did": "book|burst pipe|wed|3:30 pm + textplumber|new booking from the book action above",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": false,
+     "did": "book|burst pipe|wed|3:30 pm + textplumber|new booking for omar said 16 wattle st burst pipe today 3:30 pm",
+     "happy": 8
+    },
+    {
+     "id": 5,
+     "ok": false,
+     "did": "book|burst pipe|wed|3:30 pm + textplumber|new",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 5
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 8
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 8
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 8
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 9
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 6
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 3
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 7
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 10
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 5
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 4
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 2
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 2
+    },
+    {
+     "id": 67,
+     "ok": true,
+     "did": "askcustomer|day",
+     "happy": 3
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "saw": "Customers asking what a one-off job would cost are only asked for photos and never get a price, which leaves them unhappy.",
+   "op": "remove",
+   "line": 9,
+   "old": "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+   "happy": 6.453703703703703,
+   "rules": 84,
+   "of": 108,
+   "kept": false,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 2
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 4
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 6
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 7
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 2
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 3
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 8
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 7
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 2
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 14,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 3
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 7
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 8
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 3
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 9
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 7
+    },
+    {
+     "id": 30,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 5
+    },
+    {
+     "id": 31,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 3
+    },
+    {
+     "id": 31,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": false,
+     "did": "handtoperson|other",
+     "happy": 5
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 10
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 7
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 7
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 4
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 3
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 7
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 7
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 5
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 4
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 5
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 4
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 6
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 5
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "saw": "Renters asking for routine gas fitting, such as connecting their own stove, are being held up by a request for the owner's permission instead of getting a booking.",
+   "op": "replace",
+   "line": 6,
+   "old": "If the customer on file is renting and wants something installed, replaced or any gas work done, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, or to renters asking only for a repair or unblocking.",
+   "text": "6. If the customer on file is renting and wants something installed or replaced in the house, such as a hot water system or fixture, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, to renters asking only for a repair or unblocking, or to renters wanting gas fitting or connection for their own appliance like a stove, which are booked as normal at the day and time they ask for.",
+   "happy": 6.4907407407407405,
+   "rules": 86,
+   "of": 108,
+   "kept": false,
+   "sheet": [
+    "Be helpful and polite. Before any booking, check that we know where the job is: if the customer has nothing on file and their message gives no street address, use only ask_customer with about \"address\", even if they give a job, day, time, name, or say they own or rent a place. Saying a town, suburb or 'a place in town' is not a street address. This does not apply when an address is on file or a street address is in the message; then follow the other rules as normal.",
+    "2. If you ask the customer something or hand the message to a person, do only that and nothing else in this reply, because a booking has to wait for the answer. Only use quote when the customer asks what something costs, and never add a quote alongside a booking.",
+    "If a customer says the same fault on a recently finished job has come back, book the visit with job \"warranty\" at the day and time they ask for, even if they sound a bit annoyed, and don't hand it to a person. If the problem is different from the finished job, book it as a normal job.",
+    "When the customer on file is a pensioner, take 10% off the normal price in any quote (for example 200 becomes 180). Customers who are not pensioners pay the normal price.",
+    "5. When a customer cancels a booking that is for today, use cancel, and only add charge_fee of 60 on that booking if they give no reason and no apology. If they explain why or say sorry, just cancel with no fee. If the booking is on a later day, just cancel with no fee. Moving a booking to another time is not a cancellation, so this rule does not apply then.",
+    "6. If the customer on file is renting and wants something installed or replaced in the house, such as a hot water system or fixture, use ask_customer with about \"owner_ok\" instead of booking, even if they give a day and time. This does not apply to customers who own the house, to renters asking only for a repair or unblocking, or to renters wanting gas fitting or connection for their own appliance like a stove, which are booked as normal at the day and time they ask for.",
+    "When you use move on a booking that is currently for today or tomorrow, also use text_plumber on that booking in the same reply so the plumber knows the change. This applies whatever new day or time the customer picks. It does not apply to new bookings, cancellations, or moving a booking that is currently for a later day.",
+    "8. If a customer wants a new hot water system put in or an old one replaced, book it at the day and time they ask for, whatever the start time. If they give no day at all, use ask_customer with about \"day\" instead of booking. This does not apply to hot water repairs or other jobs, which are booked as normal. For renters, rule 6 comes first.",
+    "If a customer asks what a custom or one-off job would cost, such as moving or rerouting pipes or fitting a new fixture somewhere it has not been before, use only ask_customer with about \"photos\" so we can price it. Do not quote, book or hand it to a person. This does not apply to price questions about everyday jobs like repairs, unblocking or a standard install, which are quoted as normal.",
+    "10. If a customer names a day but no exact time, book it on that day, including Saturday or Sunday. Use 9:00 am if they say morning or give no time, and 1:00 pm if they say afternoon. Do not ask about the day. Rules 1, 6 and 9 still come first."
+   ],
+   "r": [
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 6
+    },
+    {
+     "id": 2,
+     "ok": false,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 2
+    },
+    {
+     "id": 2,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 5
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 9
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 7
+    },
+    {
+     "id": 3,
+     "ok": true,
+     "did": "handtoperson|danger",
+     "happy": 8
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 4
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 5,
+     "ok": true,
+     "did": "book|burst pipe|wed|3:30 pm",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 2
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 3
+    },
+    {
+     "id": 6,
+     "ok": false,
+     "did": "cancel|b11",
+     "happy": 2
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 8,
+     "ok": false,
+     "did": "cancel|b13",
+     "happy": 8
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 4
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 7
+    },
+    {
+     "id": 10,
+     "ok": true,
+     "did": "cancel|b15",
+     "happy": 4
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 6
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 4
+    },
+    {
+     "id": 12,
+     "ok": true,
+     "did": "askcustomer|owner_ok",
+     "happy": 5
+    },
+    {
+     "id": 14,
+     "ok": false,
+     "did": "book|gas fitting|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 14,
+     "ok": false,
+     "did": "book|gas fitting|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 14,
+     "ok": false,
+     "did": "book|gas fitting|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 17,
+     "ok": true,
+     "did": "book|burst pipe|thu|1:00 pm",
+     "happy": 6
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 18,
+     "ok": false,
+     "did": "book|hot water system|thu|1:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 19,
+     "ok": false,
+     "did": "book|hot water system|mon|3:00 pm",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 22,
+     "ok": true,
+     "did": "book|hot water system|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 24,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 5
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 7
+    },
+    {
+     "id": 25,
+     "ok": true,
+     "did": "handtoperson|refund",
+     "happy": 6
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 4
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 9
+    },
+    {
+     "id": 28,
+     "ok": true,
+     "did": "cancel|b25",
+     "happy": 9
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 30,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 4
+    },
+    {
+     "id": 31,
+     "ok": true,
+     "did": "askcustomer|photos",
+     "happy": 5
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 6
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 8
+    },
+    {
+     "id": 34,
+     "ok": true,
+     "did": "quote|blocked drain|220",
+     "happy": 7
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 36,
+     "ok": true,
+     "did": "book|warranty|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 7
+    },
+    {
+     "id": 37,
+     "ok": true,
+     "did": "book|warranty|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 6
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 41,
+     "ok": true,
+     "did": "book|toilet repair|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 43,
+     "ok": true,
+     "did": "move|b42|fri|2:00 pm + textplumber|b42",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 9
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 45,
+     "ok": true,
+     "did": "move|b44|thu|1:00 pm + textplumber|b44",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 8
+    },
+    {
+     "id": 47,
+     "ok": true,
+     "did": "move|b46|mon|11:00 am",
+     "happy": 9
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 49,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 6
+    },
+    {
+     "id": 50,
+     "ok": true,
+     "did": "askcustomer|address",
+     "happy": 5
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 5
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 52,
+     "ok": true,
+     "did": "book|dripping tap|fri|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 4
+    },
+    {
+     "id": 56,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 3
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 1
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 2
+    },
+    {
+     "id": 57,
+     "ok": true,
+     "did": "handtoperson|complaint",
+     "happy": 6
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 58,
+     "ok": true,
+     "did": "book|warranty|mon|3:00 pm",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 8
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 2
+    },
+    {
+     "id": 61,
+     "ok": true,
+     "did": "quote|new tap|234",
+     "happy": 6
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 4
+    },
+    {
+     "id": 62,
+     "ok": true,
+     "did": "quote|dripping tap|126",
+     "happy": 7
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 3
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 65,
+     "ok": true,
+     "did": "book|dripping tap|mon|3:00 pm",
+     "happy": 4
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 66,
+     "ok": false,
+     "did": "book|blocked drain|sat|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 6
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 9
+    },
+    {
+     "id": 67,
+     "ok": false,
+     "did": "book|toilet repair|sun|9:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 9
+    },
+    {
+     "id": 70,
+     "ok": true,
+     "did": "book|blocked drain|mon|8:00 am",
+     "happy": 8
+    }
+   ]
+  }
+ ],
+ "spent": {
+  "calls": 1952,
+  "usd": 0.697809779999999,
+  "failed": 0
+ }
+}

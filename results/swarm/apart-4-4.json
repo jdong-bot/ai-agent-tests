@@ -1,0 +1,380 @@
+{
+ "job": "apart",
+ "arm": "4",
+ "n": 4,
+ "rep": 4,
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "wall": 24100,
+ "usd": 0.02109582,
+ "read": 220912,
+ "wrote": 20119,
+ "clashes": 0,
+ "firstBad": 0,
+ "egBad": 0,
+ "passed": 48,
+ "of": 48,
+ "passedBefore": 48,
+ "marks": {
+  "tickets": [
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ],
+   [
+    true,
+    true,
+    true
+   ]
+  ],
+  "both": []
+ },
+ "agents": [
+  {
+   "role": "worker",
+   "k": 0,
+   "own": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "from": 17,
+   "to": 16483,
+   "does": [
+    [
+     1600,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status --sh"
+    ],
+    [
+     7288,
+     "Write",
+     "money.mjs"
+    ],
+    [
+     8414,
+     "Write",
+     "ago.mjs"
+    ],
+    [
+     9284,
+     "Write",
+     "slug.mjs"
+    ],
+    [
+     10422,
+     "Write",
+     "phone.mjs"
+    ],
+    [
+     11797,
+     "Bash",
+     "node check.mjs 1 2 3 4 && node -e '\nimport(\"./money.mjs\").th"
+    ],
+    [
+     12580,
+     "say",
+     "The inline `node -e` edge-case script was blocked, so I'll run the checker alone and then the edge cases from a separate file."
+    ],
+    [
+     13137,
+     "Bash",
+     "node check.mjs 1 2 3 4"
+    ],
+    [
+     15036,
+     "Bash",
+     "node -e 'import(\"./money.mjs\").then(m=>console.log(m.money(-"
+    ],
+    [
+     16122,
+     "say",
+     "Tickets 1–4 are written in `money.mjs`, `ago.mjs`, `slug.mjs` and `phone.mjs`, and `node check.mjs 1 2 3 4` passes; I didn't commit."
+    ]
+   ],
+   "usd": 0.00442851,
+   "turns": 9,
+   "tokens": {
+    "read": 53743,
+    "wrote": 3839
+   }
+  },
+  {
+   "role": "worker",
+   "k": 1,
+   "own": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "from": 38,
+   "to": 23967,
+   "does": [
+    [
+     1667,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status && g"
+    ],
+    [
+     12125,
+     "Write",
+     "initials.mjs"
+    ],
+    [
+     13217,
+     "Write",
+     "csv.mjs"
+    ],
+    [
+     14440,
+     "Write",
+     "shorten.mjs"
+    ],
+    [
+     16073,
+     "Write",
+     "open.mjs"
+    ],
+    [
+     18779,
+     "Bash",
+     "node check.mjs 5 6 7 8 && node -e '\nconst {initials}=await i"
+    ],
+    [
+     19577,
+     "say",
+     "The inline script was refused, so I'll run the checker alone and put the edge cases in a file outside the repo."
+    ],
+    [
+     20129,
+     "Bash",
+     "node check.mjs 5 6 7 8"
+    ],
+    [
+     21854,
+     "Bash",
+     "mkdir -p … && cat > /private/t"
+    ],
+    [
+     23563,
+     "say",
+     "Tickets 5 to 8 are written (`initials.mjs`, `csv.mjs`, `shorten.mjs`, `open.mjs`) and `node check.mjs 5 6 7 8` passes, but the changes are uncommitted and my ex"
+    ]
+   ],
+   "usd": 0.0056105600000000005,
+   "turns": 9,
+   "tokens": {
+    "read": 57318,
+    "wrote": 5478
+   }
+  },
+  {
+   "role": "worker",
+   "k": 2,
+   "own": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "from": 62,
+   "to": 19010,
+   "does": [
+    [
+     1609,
+     "Bash",
+     "ls -la && cat TICKETS.md | head -100 && cat check.mjs && git"
+    ],
+    [
+     7948,
+     "Write",
+     "abn.mjs"
+    ],
+    [
+     9129,
+     "Write",
+     "size.mjs"
+    ],
+    [
+     10159,
+     "Write",
+     "and.mjs"
+    ],
+    [
+     11148,
+     "Write",
+     "ranges.mjs"
+    ],
+    [
+     12843,
+     "Bash",
+     "node check.mjs 9 10 11 12 && node -e '\nimport(\"./size.mjs\")."
+    ],
+    [
+     13549,
+     "say",
+     "The inline probe was blocked, so I'll run the checker alone and then the probe as a separate script file."
+    ],
+    [
+     14132,
+     "Bash",
+     "node check.mjs 9 10 11 12 && git status --short"
+    ],
+    [
+     17435,
+     "Bash",
+     "cat > …"
+    ],
+    [
+     18613,
+     "say",
+     "Tickets 9–12 are written (`abn.mjs`, `size.mjs`, `and.mjs`, `ranges.mjs`) and `node check.mjs 9 10 11 12` passes, but I left them uncommitted and my extra edge-"
+    ]
+   ],
+   "usd": 0.00494581,
+   "turns": 9,
+   "tokens": {
+    "read": 55538,
+    "wrote": 4490
+   }
+  },
+  {
+   "role": "worker",
+   "k": 3,
+   "own": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "from": 87,
+   "to": 24011,
+   "does": [
+    [
+     1636,
+     "Bash",
+     "ls -la && cat TICKETS.md && cat check.mjs && git status --sh"
+    ],
+    [
+     9843,
+     "Bash",
+     "cat > share.mjs <<'EOF'\n// Split whole cents by weight; left"
+    ],
+    [
+     14823,
+     "Bash",
+     "cat > share.mjs <<'EOF'\n// Split whole cents by weight; left"
+    ],
+    [
+     17962,
+     "Write",
+     "share.mjs"
+    ],
+    [
+     18889,
+     "Write",
+     "nth.mjs"
+    ],
+    [
+     20152,
+     "Write",
+     "workdays.mjs"
+    ],
+    [
+     21614,
+     "Write",
+     "changes.mjs"
+    ],
+    [
+     22172,
+     "Bash",
+     "node check.mjs 13 14 15 16 && git status --short"
+    ],
+    [
+     23596,
+     "say",
+     "Tickets 13–16 are done (`share.mjs`, `nth.mjs`, `workdays.mjs`, `changes.mjs`), and `node check.mjs 13 14 15 16` passes. I haven't committed them."
+    ]
+   ],
+   "usd": 0.0061109400000000005,
+   "turns": 9,
+   "tokens": {
+    "read": 54313,
+    "wrote": 6312
+   }
+  }
+ ]
+}
